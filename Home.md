@@ -26,4 +26,4 @@ Zhonghao Wan
 
 ## Training
 
-If you want to be trained on the instrument, please contact the superuser (currently, Ian Billinge, ian.billinge@yale.edu)
+If you want to be trained on the instrument, please contact the superuser (currently, Ian Billinge)
