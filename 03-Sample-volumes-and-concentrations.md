@@ -18,9 +18,11 @@ Multi-injection mode is therefore desirable if you have little sample volume, or
 You won’t damage the machine. You will simply inject air into the combustion chamber and measure atmospheric CO2.
 
 ## What happens if my sample contains too much carbon? 
-If too much CO2 passes by the detector, the instrument will return a signal that looks like this:
+If too much CO2 passes by the detector, the detector will have full IR light absorption from all the CO2. It will return a signal that looks like this:
 
 <img width="560" height="268" alt="toc_measurement" src="https://github.com/user-attachments/assets/868161ba-90b3-4aba-9e36-051b48dcc47d" />
 
 
-**The machine will not alert you if this happens -- it will simply try to integrate under the peak that is does have and blindly report a TOC or NPOC value using the calibration curve you provided. It is very important to manually inspect your peaks if you are close to the instrument detection limit.**
+**The machine will not alert you if this happens -- it will try to integrate under the peak and blindly report a TOC or NPOC value using the calibration curve you provided. This is inaccurate, since part of the peak is missing. It is very important to manually inspect your peaks if you are close to the instrument detection limit.**
+
+If this happens, dilute your samples and try again. A good rule of thumb is to dilute to between 10 and 100 mg/L TC for best quality data.
