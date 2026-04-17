@@ -19,7 +19,8 @@ You won’t damage the machine. You will simply inject air into the combustion c
 
 ## What happens if my sample contains too much carbon? 
 If too much CO2 passes by the detector, the instrument will return a signal that looks like this:
-<img width="560" height="268" alt="toc_measurement" src="https://github.com/user-attachments/assets/982e5c6d-dafb-4904-b0ad-6479f5ea2b0c" />
+
+<img width="560" height="268" alt="toc_measurement" src="https://github.com/user-attachments/assets/868161ba-90b3-4aba-9e36-051b48dcc47d" />
 
 
 **The machine will not alert you if this happens -- it will simply try to integrate under the peak that is does have and blindly report a TOC or NPOC value using the calibration curve you provided. It is very important to manually inspect your peaks if you are close to the instrument detection limit.**
