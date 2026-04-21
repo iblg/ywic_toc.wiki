@@ -50,3 +50,34 @@ c) Select the calibration curve (if desired).
 You can put in sample names, if desired.
 
 > **Note: If you are doing TC/IC measurements, you will have to repeat step 8 (sample insertion) twice: once to put in your TC samples, and once your IC samples. The screenshot just above this shows a table where Vials 1-5 will be measured twice: once for TC and once for IC.**
+
+10. Connect to the instrument. Click `Connect` in the top right of the `LabSolutions` window.
+
+* A screen will pop up, trying to establish a connection with the instrument.
+> ** Note: The connection often cannot be established at this point. If this happens, try these things in order: (1) Simply click `Connect` again and see what happens. (2) Turn the instrument off and on again by hitting the power button. (3) Close and reopen `LabSolutions`. (4) Check cable connections. (5) Restart the computer.**
+
+
+11. The `Background Monitor` will appear. This tracks the major instrument diagnostics:
+
+* Baseline (NDIR detector) Position
+* Baseline Fluctuation
+* Baseline noise
+* Supply gas pressure
+* Carrier gas flow
+* Furnace temperature
+* Dehumidifier temperature
+* NDIR temperature
+* Sparge gas flow
+
+At instrument startup, the furnace temperature is usually ~room temperature. It will take about 30 minutes for the furnace to warm up sufficiently. The baseline NDIR signal always starts off with a red X. If things are working well, it should settle down in a couple of minutes.
+
+<img width="618" height="541" alt="08" src="https://github.com/user-attachments/assets/9e6907bf-4f72-4d7b-a766-2e9801d1af50" />
+
+12. Wait for the instrument to have all good diagnostics, then click `Start` in the top right of the `LabSolutions` window.
+
+13. The `Measurement Start` page will appear. Make sure to select `Shut Down Instrument` after measurement, unless there is a user who wants to use the instrument directly after you.
+> ** Note: Important! Keeping the furnace on for a prolonged period (i.e., days) is not good! Please make sure you do not leave the furnace on for a long time!**
+
+<img width="559" height="463" alt="09" src="https://github.com/user-attachments/assets/7a8e4ddd-e518-4c8f-a703-f41b3a05ec45" />
+
+14. Click `Start`!
