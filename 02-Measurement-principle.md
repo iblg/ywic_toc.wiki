@@ -21,7 +21,7 @@ NPOC is measured by first sending your sample to the gas sparging chamber. Like 
 NPOC is sometimes preferable over the TC - IC method if you have a very low concentration of organic carbon.
 
 # Purgeable organic carbon (POC)
-POC measurement is done by first sending the sample to the sparging chamber, acidifying it, and removing all of the inorganic carbon and the purgeable organic carbon. The gas stream carrying the IC + POC is directed through a bed of LiOH, which captures CO2 as Li2CO3. The remaining gas stream should have the POC and continue to the detector. 
+POC measurement is done by first sending the sample to the sparging chamber. Acid is added, and gas is sparged through the sample. This removes all of the inorganic carbon and the purgeable organic carbon. The gas stream carrying the IC + POC is directed through a bed of LiOH, which captures CO2 as Li2CO3. The remaining gas stream should contain the POC. This stream is then combusted, and the combustion products are sent to the detector.
 
 # Total Nitrogen (TN)
 [Under constuction]
