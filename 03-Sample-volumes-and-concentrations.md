@@ -1,9 +1,9 @@
 ## How much sample do I need?
 It depends on your experimental method. 
 
-The instrument only injects between 50 and 150 microliters of water into the combustion chamber (the injection volume is set in your method). However, the instrument withdraws about 1.5 or 2 mL (the tech was not sure the precise amount) for rinsing of the tubes that run through the instrument. To gauge how large your injections are, I recommend setting up your method, running it, and seeing what volume or weight remains.  
+The instrument only injects between 50 and 150 microliters of water into the combustion chamber (the injection volume is set in your method). However, the instrument withdraws about 4 mL (the tech was not sure the precise amount) for rinsing of the tubes that run through the instrument. To gauge how large your injections are, I recommend setting up your method, running it, and seeing what volume or weight remains.  
 
-The minimum possible sample volume is, therefore, probably 2 mL + whatever dead volume there is in the bottom of the sampling vial that the needle can’t reach + whatever extra sample you want to ensure you don't inject air into the chamber. 
+The minimum possible sample volume is, therefore, probably 4 mL + whatever dead volume there is in the bottom of the sampling vial that the needle can’t reach + extra sample to ensure you don't inject air into the chamber. 
 
 If the instrument performs multiple replicates (which is recommended, to give you better statistics and avoid outliers), it will repeat all of the above for each replicate. This increases the volume consumed: the volume will be the single-replicate volume multiplied by the number of replicates.
 
