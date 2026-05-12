@@ -4,6 +4,26 @@
 * If LED is blank, the instrument power switch (right side of instrument) is in the off position. Flick it to the on position.
 <img width="384" height="512" alt="IMG_6645" src="https://github.com/user-attachments/assets/c2993a17-4be9-405e-aaf1-c4eed42ebffe" />
 
+2. Fill needle wash:
+Fill the needle wash bottle with DI water (sufficient for your samples). The needle wash seems to consume about 30 mL/sample.
+<img width="960" height="1280" alt="IMG_6647" src="https://github.com/user-attachments/assets/cc9712b6-35a5-44ca-85bf-ae8ba9cc8a6e" />
+
+3. Check acids and dilution water and refill if needed. 
+
+The acids and dilution water (see photo below) are used to acidify and dilute samples during measurement. Acidification is important to manage dissolved inorganic carbon (See page on measurement principles for more details).
+<img width="960" height="1280" alt="IMG_6648" src="https://github.com/user-attachments/assets/d52b1479-b219-4006-a7d4-217e4768fd4d" />
+These acid consumables are consumed very slowly. They only need to be refilled if they are close to being exhausted.
+
+Dilution water is in the large, plastic bottle. If you wish, the machine can do a first, rough measurement and then auto-dilute your sample into the instrument's most sensitive range. At present (2026), no users are using this option. If you do want to use it, create a new method that includes auto-dilution. If using auto-dilution, it is probably best practice to empty and refill this bottle every time.
+
+4. Check humidifier water level.
+
+The humidifier needs to be refilled periodically to the "High" line. It is recommended to check it before running the instrument each time. To refill, remove the cap and use a goose-necked squeeze bottle of DI water to fill up to the "High" line.
+<img width="960" height="1280" alt="IMG_6649" src="https://github.com/user-attachments/assets/a7095b8a-49fc-466d-ae98-60e4f0c8d5bf" />
+
+
+
+
 2. Start `LabSolutions` software.
 <img width="576" height="324" alt="01" src="https://github.com/user-attachments/assets/9012f7aa-c7ea-4123-8c74-6156c6a9fb33" />
 
@@ -72,6 +92,14 @@ You can put in sample names, if desired.
 At instrument startup, the furnace temperature is usually ~room temperature. It will take about 30 minutes for the furnace to warm up sufficiently. The baseline NDIR signal always starts off with a red X. If things are working well, it should settle down in a couple of minutes.
 
 <img width="618" height="541" alt="08" src="https://github.com/user-attachments/assets/9e6907bf-4f72-4d7b-a766-2e9801d1af50" />
+
+If, after a minute, gas flow is abnormal, check the gas regulator:
+
+<img width="960" height="1280" alt="IMG_6646" src="https://github.com/user-attachments/assets/00ae4ef6-5340-46e3-a5f7-f768f936a34c" />
+
+Both of the on/off valves should be wide open. Adjust the pressure regulating valve in the middle until the supply pressure is 45 psi. There is some lag in the gauge, so always return to check the supply pressure after a minute.
+
+There should still be pressure in the tank. If there is no pressure, change the gas cylinder (you can ask the superuser or lab manager to do this). 
 
 12. Wait for the instrument to have all good diagnostics, then click `Start` in the top right of the `LabSolutions` window.
 
