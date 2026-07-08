@@ -4,7 +4,12 @@ YWIC has some vials on hand below the instrument for emergency/temporary use onl
 
 ## Where to buy
 
-If your group doesn't already have vials, they can be purchased from Shimadzu. However, getting them from a third-party supplier will likely be cheaper. Link to [vials](https://www.mn-net.com/us/screw-neck-vial-n-20-22.7x86.0-mm-24.0-ml-flat-bottom-clear-702099) and [caps + septa](https://www.mn-net.com/us/screw-closure-bonded-n-20-pp-white-center-hole-silicone-w./ptfe-beige-1.5mm-702181). Anything with the correct outer dimensions works fine.
+If your group doesn't already have vials, they can be purchased from Shimadzu. 
+
+
+However, getting them from a third-party supplier will likely be cheaper. Anything with outer diameter of 22.7 mm (nominal diameter N20) or slightly smaller and height ~86 mm will work fine. If caps are unavailable, vials can be sealed with aluminum foil (do not use parafilm since it is organic in nature).
+
+Macherey-Nagel makes [vials](https://www.mn-net.com/us/Screw-neck-vial-N-20-22.7x86.0-mm-24.0-mL-flat-bottom-clear-702099) and [caps + septa](https://www.mn-net.com/us/Screw-closure-bonded-N-20-PP-white-center-hole-Silicone-w.-PTFE-beige-1.5mm-702181) that are very cost-effective. 
 
 ## How to clean
 
