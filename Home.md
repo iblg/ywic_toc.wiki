@@ -22,7 +22,7 @@ Julia Simon
 
 Shasha Yang
 
-Zhonghao Wan
+Julia Simon
 
 ## Training
 
