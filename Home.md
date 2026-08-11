@@ -25,7 +25,6 @@ Julia Simon
 
 Shasha Yang
 
-Julia Simon
 
 ## Training
 
