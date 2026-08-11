@@ -1,14 +1,17 @@
 # Home
 Welcome to the YWIC TOC documentation!
 
-## Superuser (April 2026):
+## Superusers (April 2026):
 Ian Billinge
+Shasha Yang
 
-## Users (April 2026):
+## Users (August 2026):
 
 Seunghee Chae
 
 Claire Chouinard
+
+Junyoung Park
 
 Yana Eber
 
