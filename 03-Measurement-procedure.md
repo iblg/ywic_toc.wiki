@@ -12,9 +12,11 @@ Fill the needle wash bottle with DI water (sufficient for your samples). The nee
 
 The acids and dilution water (see photo below) are used to acidify and dilute samples during measurement. Acidification is important to manage dissolved inorganic carbon (See page on measurement principles for more details). These acid consumables are consumed very slowly. They only need to be refilled if they are close to being exhausted.
 
-Dilution water is in the large, plastic bottle. If you wish, the machine can do a first, rough measurement and then auto-dilute your sample into the instrument's most sensitive range. At present (2026), no users are using this option. If you do want to use it, create a new method that includes auto-dilution. If using auto-dilution, it is probably best practice to empty and refill this bottle every time.
+Dilution water is in the large, plastic bottle. If you wish, the machine can do a first, rough measurement and then auto-dilute your sample into the instrument's most sensitive range. The machine can also use this dilution water to dilute a single standard and create a calibration curve (saving you the need to pipet). If you do want to use the dilution feature, create a new method that includes auto-dilution. If using auto-dilution, it is probably best practice to empty and refill this bottle every time, or bring your own bottle of DI water (that has a compatible cap).
 
 <img width="480" height="640" alt="IMG_6648" src="https://github.com/user-attachments/assets/d52b1479-b219-4006-a7d4-217e4768fd4d" />
+
+> ** Note: If you use the existing DI dilution water bottle, the water is likely equilibrated with the atmosphere, meaning it will contain inorganic carbon. Keep this in mind in your data analysis.**
 
 4. Check humidifier water level.
 
