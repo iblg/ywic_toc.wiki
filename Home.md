@@ -3,6 +3,7 @@ Welcome to the YWIC TOC documentation!
 
 ## Superusers (April 2026):
 Ian Billinge
+
 Shasha Yang
 
 ## Users (August 2026):
@@ -25,7 +26,11 @@ Julia Simon
 
 Shasha Yang
 
+Hana Alhawaj
+
+Andrew Fouty
+
 
 ## Training
 
-If you want to be trained on the instrument, please contact the superuser (currently, Ian Billinge)
+If you want to be trained on the instrument, please contact the superusers.
