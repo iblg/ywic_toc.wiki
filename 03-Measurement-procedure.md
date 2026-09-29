@@ -1,6 +1,6 @@
 1. Turn on instrument:
 * If LED on power button (front panel) is green, the instrument is on.
-* If LED on power button is yellow, press the power button to turn it on.
+* If LED on power button is red, press the power button to turn it on.
 * If LED is blank, the instrument power switch (right side of instrument) is in the off position. Flick it to the on position.
 <img width="384" height="512" alt="IMG_6645" src="https://github.com/user-attachments/assets/c2993a17-4be9-405e-aaf1-c4eed42ebffe" />
 
