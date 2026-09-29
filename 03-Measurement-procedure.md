@@ -16,7 +16,7 @@ Dilution water is in the large, plastic bottle. If you wish, the machine can do 
 
 <img width="480" height="640" alt="IMG_6648" src="https://github.com/user-attachments/assets/d52b1479-b219-4006-a7d4-217e4768fd4d" />
 
-> ** Note: If you use the existing DI dilution water bottle, the water is likely equilibrated with the atmosphere, meaning it will contain inorganic carbon. Keep this in mind in your data analysis.**
+> **Note: If you use the existing DI dilution water bottle, the water is likely equilibrated with the atmosphere, meaning it will contain inorganic carbon. Keep this in mind in your data analysis.**
 
 4. Check humidifier water level.
 
@@ -77,7 +77,7 @@ You can put in sample names, if desired.
 12. Connect to the instrument. Click `Connect` in the top right of the `LabSolutions` window.
 
 * A screen will pop up, trying to establish a connection with the instrument.
-> ** Note: The connection often cannot be established at this point. If this happens, try these things in order: (1) Simply click `Connect` again and see what happens. (2) Turn the instrument off and on again by hitting the power button. (3) Close and reopen `LabSolutions`. (4) Check cable connections. (5) Restart the computer.**
+> **Note: The connection often cannot be established at this point. If this happens, try these things in order: (1) Simply click `Connect` again and see what happens. (2) Turn the instrument off and on again by hitting the power button. (3) Close and reopen `LabSolutions`. (4) Check cable connections. (5) Restart the computer.**
 
 
 13. Click on `Monitor` in the top right of the `LabSolutions` software. This tracks the major instrument diagnostics:
@@ -106,14 +106,14 @@ There should still be pressure in the tank. If there is no pressure, change the 
 
 12. Wait for the instrument to have all good diagnostics, then click `Start` in the top right of the `LabSolutions` window.
 
-> ** Note: The instrument may throw an error saying it is already connected. If this happens, it is connected to another sample table that is still open in `LabSolutions`. To resolve, 
+> **Note: The instrument may throw an error saying it is already connected. If this happens, it is connected to another sample table that is still open in `LabSolutions`. To resolve, 
 > * Close every other table (saving the table if there are any unsaved changes, of course). 
 > * Eventually, you will find the table that is connected to the instrument -- the table will refuse to close.
 > * Click `Connect` to disconnect from the table, then close that table.
 > * Select your own table and click `Connect`**
 
 13. The `Measurement Start` page will appear. Make sure to select `Shut Down Instrument` after measurement, unless there is a user who wants to use the instrument directly after you.
-> ** Note: Important! Keeping the furnace on for a prolonged period (i.e., days) is not good! Please make sure you do not leave the furnace on for a long time!**
+> **Note: Important! Keeping the furnace on for a prolonged period (i.e., days) is not good! Please make sure you do not leave the furnace on for a long time!**
 
 <img width="559" height="463" alt="09" src="https://github.com/user-attachments/assets/7a8e4ddd-e518-4c8f-a703-f41b3a05ec45" />
 
