@@ -24,8 +24,6 @@ Yonghyeon Kim
 
 Julia Simon
 
-Shasha Yang
-
 Hana Alhawaj
 
 Andrew Fouty
